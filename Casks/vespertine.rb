@@ -1,6 +1,6 @@
 cask "vespertine" do
-  version "1.3.6"
-  sha256 "4ad07313da8c25926479b9cf8fe5569892d2a7348edb05e73517a4a35ae9cc5d"
+  version "1.4.0"
+  sha256 "66ebbc4a34f7244e750de4133b5839bf9d07d1532a15eb5f272d585cd94c99c6"
 
   url "https://github.com/vespertineapp/Vespertine/releases/download/v#{version}/Vespertine-#{version}.dmg"
   name "Vespertine"
